@@ -20,3 +20,19 @@ section span {
 article span {
     background-color: yellow;
 }
+
+ul{
+    padding-left: 15px;
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+thead{
+    background-color: skyblue;   
+}
+thead >tr {
+    color:white;
+}
