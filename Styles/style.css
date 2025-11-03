@@ -1,0 +1,9 @@
+header {
+    background-color: lightskyblue;
+    background-image: url("../img/pattern.png");
+    background-size: 130px;
+}
+
+#logo {
+    width: 200px;
+}
