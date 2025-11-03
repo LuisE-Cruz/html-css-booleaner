@@ -28,11 +28,28 @@ ul{
 table{
     border-collapse: collapse;
     width: 100%;
+    margin-bottom: 15px;
 }
 
-thead{
-    background-color: skyblue;   
+thead>tr{
+    background-color: rgb(9, 87, 117);   
 }
+
 thead >tr {
     color:white;
+}
+thead  .w-50 {
+    width: 50%;
+    
+}
+tbody tr:nth-child(odd){ 
+    background-color: lightskyblue;
+}
+
+footer p{
+    background-image: url(../img/monitor.jpg);
+}
+
+main>section>p{
+    margin-bottom: 0px;
 }
