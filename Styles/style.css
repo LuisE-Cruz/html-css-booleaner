@@ -2,8 +2,21 @@ header {
     background-color: lightskyblue;
     background-image: url("../img/pattern.png");
     background-size: 130px;
+    padding-top: 30px;
 }
 
 #logo {
-    width: 200px;
+    width: 140px;
+}
+
+section span {
+    color: lightskyblue;
+}
+
+.Testi-grigi{
+    color: grey;
+}
+
+article span {
+    background-color: yellow;
 }
